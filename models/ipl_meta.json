@@ -1,0 +1,333 @@
+{
+  "format": "ipl",
+  "feature_cols": [
+    "team1_won_toss",
+    "toss_elect_bat",
+    "team1_avg_runs_5",
+    "team2_avg_runs_5",
+    "team1_avg_runs_10",
+    "team2_avg_runs_10",
+    "team1_win_rate_5",
+    "team2_win_rate_5",
+    "team1_win_rate_10",
+    "team2_win_rate_10",
+    "team1_avg_pp_runs",
+    "team2_avg_pp_runs",
+    "h2h_team1_win_rate",
+    "team1_venue_matches",
+    "team1_venue_win_rate",
+    "team1_encoded",
+    "team2_encoded",
+    "venue_encoded"
+  ],
+  "target_encodings": {
+    "team1_map": {
+      "Chennai Super Kings": 0.455128205128205,
+      "Delhi Capitals": 0.5114942528735632,
+      "Kolkata Knight Riders": 0.4907407407407407,
+      "Mumbai Indians": 0.4382716049382715,
+      "Punjab Kings": 0.4226190476190475,
+      "Rajasthan Royals": 0.5144927536231884,
+      "Royal Challengers Bangalore": 0.5144927536231884,
+      "Sunrisers Hyderabad": 0.532051282051282
+    },
+    "team2_map": {
+      "Chennai Super Kings": 0.4382716049382715,
+      "Delhi Capitals": 0.494047619047619,
+      "Kolkata Knight Riders": 0.4097222222222221,
+      "Mumbai Indians": 0.5297619047619048,
+      "Punjab Kings": 0.3796296296296296,
+      "Rajasthan Royals": 0.6014492753623187,
+      "Royal Challengers Bangalore": 0.4513888888888888,
+      "Sunrisers Hyderabad": 0.5297619047619048
+    },
+    "venue_map": {
+      "Arun Jaitley Stadium": 0.536036036036036,
+      "Eden Gardens": 0.4382716049382715,
+      "M.Chinnaswamy Stadium": 0.5572916666666666,
+      "MA Chidambaram Stadium": 0.4238095238095238,
+      "Wankhede Stadium": 0.4572649572649572
+    }
+  },
+  "team_stats": {
+    "Mumbai Indians": {
+      "avg_runs_5": 284.8,
+      "avg_runs_10": 283.0,
+      "win_rate_5": 0.6,
+      "win_rate_10": 0.4,
+      "avg_pp_runs": 57.0
+    },
+    "Rajasthan Royals": {
+      "avg_runs_5": 290.8,
+      "avg_runs_10": 296.7,
+      "win_rate_5": 0.4,
+      "win_rate_10": 0.6,
+      "avg_pp_runs": 58.2
+    },
+    "Kolkata Knight Riders": {
+      "avg_runs_5": 283.6,
+      "avg_runs_10": 284.0,
+      "win_rate_5": 1.0,
+      "win_rate_10": 0.7,
+      "avg_pp_runs": 55.4
+    },
+    "Punjab Kings": {
+      "avg_runs_5": 278.0,
+      "avg_runs_10": 287.9,
+      "win_rate_5": 0.4,
+      "win_rate_10": 0.6,
+      "avg_pp_runs": 54.0
+    },
+    "Sunrisers Hyderabad": {
+      "avg_runs_5": 272.0,
+      "avg_runs_10": 286.2,
+      "win_rate_5": 0.4,
+      "win_rate_10": 0.5,
+      "avg_pp_runs": 50.8
+    },
+    "Chennai Super Kings": {
+      "avg_runs_5": 259.2,
+      "avg_runs_10": 280.6,
+      "win_rate_5": 0.4,
+      "win_rate_10": 0.5,
+      "avg_pp_runs": 45.2
+    },
+    "Delhi Capitals": {
+      "avg_runs_5": 272.4,
+      "avg_runs_10": 279.7,
+      "win_rate_5": 0.2,
+      "win_rate_10": 0.3,
+      "avg_pp_runs": 51.2
+    },
+    "Royal Challengers Bangalore": {
+      "avg_runs_5": 280.4,
+      "avg_runs_10": 279.6,
+      "win_rate_5": 0.6,
+      "win_rate_10": 0.5,
+      "avg_pp_runs": 53.6
+    }
+  },
+  "venue_stats": {
+    "Chennai Super Kings|||Arun Jaitley Stadium": {
+      "matches": 3,
+      "win_rate": 0.0
+    },
+    "Chennai Super Kings|||Eden Gardens": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "Chennai Super Kings|||M.Chinnaswamy Stadium": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "Chennai Super Kings|||MA Chidambaram Stadium": {
+      "matches": 4,
+      "win_rate": 0.5
+    },
+    "Chennai Super Kings|||Wankhede Stadium": {
+      "matches": 5,
+      "win_rate": 0.6
+    },
+    "Delhi Capitals|||Arun Jaitley Stadium": {
+      "matches": 7,
+      "win_rate": 0.42857142857142855
+    },
+    "Delhi Capitals|||Eden Gardens": {
+      "matches": 3,
+      "win_rate": 0.6666666666666666
+    },
+    "Delhi Capitals|||M.Chinnaswamy Stadium": {
+      "matches": 6,
+      "win_rate": 0.5
+    },
+    "Delhi Capitals|||MA Chidambaram Stadium": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "Delhi Capitals|||Wankhede Stadium": {
+      "matches": 1,
+      "win_rate": 1.0
+    },
+    "Kolkata Knight Riders|||Arun Jaitley Stadium": {
+      "matches": 1,
+      "win_rate": 1.0
+    },
+    "Kolkata Knight Riders|||Eden Gardens": {
+      "matches": 4,
+      "win_rate": 0.25
+    },
+    "Kolkata Knight Riders|||M.Chinnaswamy Stadium": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "Kolkata Knight Riders|||Wankhede Stadium": {
+      "matches": 1,
+      "win_rate": 1.0
+    },
+    "Mumbai Indians|||Eden Gardens": {
+      "matches": 4,
+      "win_rate": 0.25
+    },
+    "Mumbai Indians|||M.Chinnaswamy Stadium": {
+      "matches": 4,
+      "win_rate": 0.5
+    },
+    "Mumbai Indians|||MA Chidambaram Stadium": {
+      "matches": 4,
+      "win_rate": 0.5
+    },
+    "Mumbai Indians|||Wankhede Stadium": {
+      "matches": 5,
+      "win_rate": 0.4
+    },
+    "Punjab Kings|||Arun Jaitley Stadium": {
+      "matches": 5,
+      "win_rate": 0.6
+    },
+    "Punjab Kings|||M.Chinnaswamy Stadium": {
+      "matches": 1,
+      "win_rate": 1.0
+    },
+    "Punjab Kings|||MA Chidambaram Stadium": {
+      "matches": 7,
+      "win_rate": 0.14285714285714285
+    },
+    "Punjab Kings|||Wankhede Stadium": {
+      "matches": 5,
+      "win_rate": 0.4
+    },
+    "Rajasthan Royals|||Arun Jaitley Stadium": {
+      "matches": 3,
+      "win_rate": 1.0
+    },
+    "Rajasthan Royals|||Eden Gardens": {
+      "matches": 3,
+      "win_rate": 0.6666666666666666
+    },
+    "Rajasthan Royals|||MA Chidambaram Stadium": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "Rajasthan Royals|||Wankhede Stadium": {
+      "matches": 5,
+      "win_rate": 0.2
+    },
+    "Royal Challengers Bangalore|||Arun Jaitley Stadium": {
+      "matches": 3,
+      "win_rate": 0.6666666666666666
+    },
+    "Royal Challengers Bangalore|||M.Chinnaswamy Stadium": {
+      "matches": 5,
+      "win_rate": 0.8
+    },
+    "Royal Challengers Bangalore|||MA Chidambaram Stadium": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "Royal Challengers Bangalore|||Wankhede Stadium": {
+      "matches": 3,
+      "win_rate": 0.0
+    },
+    "Sunrisers Hyderabad|||Arun Jaitley Stadium": {
+      "matches": 5,
+      "win_rate": 0.6
+    },
+    "Sunrisers Hyderabad|||Eden Gardens": {
+      "matches": 1,
+      "win_rate": 0.0
+    },
+    "Sunrisers Hyderabad|||M.Chinnaswamy Stadium": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "Sunrisers Hyderabad|||MA Chidambaram Stadium": {
+      "matches": 4,
+      "win_rate": 0.5
+    },
+    "Sunrisers Hyderabad|||Wankhede Stadium": {
+      "matches": 4,
+      "win_rate": 0.75
+    }
+  },
+  "h2h_stats": {
+    "Mumbai Indians|||Rajasthan Royals": 1.0,
+    "Mumbai Indians|||Kolkata Knight Riders": 0.5,
+    "Mumbai Indians|||Punjab Kings": 0.4444444444444444,
+    "Mumbai Indians|||Sunrisers Hyderabad": 0.5,
+    "Mumbai Indians|||Chennai Super Kings": 0.4,
+    "Mumbai Indians|||Delhi Capitals": 0.3333333333333333,
+    "Mumbai Indians|||Royal Challengers Bangalore": 0.3333333333333333,
+    "Rajasthan Royals|||Mumbai Indians": 0.0,
+    "Rajasthan Royals|||Kolkata Knight Riders": 0.5,
+    "Rajasthan Royals|||Punjab Kings": 0.5,
+    "Rajasthan Royals|||Sunrisers Hyderabad": 0.8,
+    "Rajasthan Royals|||Chennai Super Kings": 0.25,
+    "Rajasthan Royals|||Delhi Capitals": 0.5,
+    "Rajasthan Royals|||Royal Challengers Bangalore": 0.0,
+    "Kolkata Knight Riders|||Mumbai Indians": 0.5,
+    "Kolkata Knight Riders|||Rajasthan Royals": 0.5,
+    "Kolkata Knight Riders|||Punjab Kings": 0.5,
+    "Kolkata Knight Riders|||Sunrisers Hyderabad": 0.5,
+    "Kolkata Knight Riders|||Chennai Super Kings": 1.0,
+    "Kolkata Knight Riders|||Delhi Capitals": 0.4,
+    "Kolkata Knight Riders|||Royal Challengers Bangalore": 1.0,
+    "Punjab Kings|||Mumbai Indians": 0.5555555555555556,
+    "Punjab Kings|||Rajasthan Royals": 0.5,
+    "Punjab Kings|||Kolkata Knight Riders": 0.5,
+    "Punjab Kings|||Sunrisers Hyderabad": 0.0,
+    "Punjab Kings|||Chennai Super Kings": 1.0,
+    "Punjab Kings|||Delhi Capitals": 0.5,
+    "Punjab Kings|||Royal Challengers Bangalore": 0.0,
+    "Sunrisers Hyderabad|||Mumbai Indians": 0.5,
+    "Sunrisers Hyderabad|||Rajasthan Royals": 0.2,
+    "Sunrisers Hyderabad|||Kolkata Knight Riders": 0.5,
+    "Sunrisers Hyderabad|||Punjab Kings": 1.0,
+    "Sunrisers Hyderabad|||Chennai Super Kings": 0.25,
+    "Sunrisers Hyderabad|||Delhi Capitals": 0.42857142857142855,
+    "Sunrisers Hyderabad|||Royal Challengers Bangalore": 0.7142857142857143,
+    "Chennai Super Kings|||Mumbai Indians": 0.6,
+    "Chennai Super Kings|||Rajasthan Royals": 0.75,
+    "Chennai Super Kings|||Kolkata Knight Riders": 0.0,
+    "Chennai Super Kings|||Punjab Kings": 0.0,
+    "Chennai Super Kings|||Sunrisers Hyderabad": 0.75,
+    "Chennai Super Kings|||Delhi Capitals": 0.8333333333333334,
+    "Chennai Super Kings|||Royal Challengers Bangalore": 0.42857142857142855,
+    "Delhi Capitals|||Mumbai Indians": 0.6666666666666666,
+    "Delhi Capitals|||Rajasthan Royals": 0.5,
+    "Delhi Capitals|||Kolkata Knight Riders": 0.6,
+    "Delhi Capitals|||Punjab Kings": 0.5,
+    "Delhi Capitals|||Sunrisers Hyderabad": 0.5714285714285714,
+    "Delhi Capitals|||Chennai Super Kings": 0.16666666666666666,
+    "Delhi Capitals|||Royal Challengers Bangalore": 0.5,
+    "Royal Challengers Bangalore|||Mumbai Indians": 0.6666666666666666,
+    "Royal Challengers Bangalore|||Rajasthan Royals": 1.0,
+    "Royal Challengers Bangalore|||Kolkata Knight Riders": 0.0,
+    "Royal Challengers Bangalore|||Punjab Kings": 1.0,
+    "Royal Challengers Bangalore|||Sunrisers Hyderabad": 0.2857142857142857,
+    "Royal Challengers Bangalore|||Chennai Super Kings": 0.5714285714285714,
+    "Royal Challengers Bangalore|||Delhi Capitals": 0.5
+  },
+  "all_teams": [
+    "Chennai Super Kings",
+    "Delhi Capitals",
+    "Kolkata Knight Riders",
+    "Mumbai Indians",
+    "Punjab Kings",
+    "Rajasthan Royals",
+    "Royal Challengers Bangalore",
+    "Sunrisers Hyderabad"
+  ],
+  "all_venues": [
+    "Arun Jaitley Stadium",
+    "Eden Gardens",
+    "M.Chinnaswamy Stadium",
+    "MA Chidambaram Stadium",
+    "Wankhede Stadium"
+  ],
+  "global_mean_runs": 284.43333333333334,
+  "global_mean_win_rate": 0.48333333333333334,
+  "train_size": 96,
+  "test_size": 24,
+  "accuracy": 0.5833,
+  "auc": 0.8148
+}

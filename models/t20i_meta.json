@@ -1,0 +1,337 @@
+{
+  "format": "t20i",
+  "feature_cols": [
+    "team1_won_toss",
+    "toss_elect_bat",
+    "team1_avg_runs_5",
+    "team2_avg_runs_5",
+    "team1_avg_runs_10",
+    "team2_avg_runs_10",
+    "team1_win_rate_5",
+    "team2_win_rate_5",
+    "team1_win_rate_10",
+    "team2_win_rate_10",
+    "team1_avg_pp_runs",
+    "team2_avg_pp_runs",
+    "h2h_team1_win_rate",
+    "team1_venue_matches",
+    "team1_venue_win_rate",
+    "team1_encoded",
+    "team2_encoded",
+    "venue_encoded"
+  ],
+  "target_encodings": {
+    "team1_map": {
+      "Australia": 0.4071428571428571,
+      "England": 0.42,
+      "India": 0.4352941176470588,
+      "New Zealand": 0.456,
+      "Pakistan": 0.3375,
+      "South Africa": 0.48,
+      "Sri Lanka": 0.3851851851851852,
+      "West Indies": 0.611764705882353
+    },
+    "team2_map": {
+      "Australia": 0.47,
+      "England": 0.5428571428571429,
+      "India": 0.3357142857142857,
+      "New Zealand": 0.4428571428571429,
+      "Pakistan": 0.3357142857142857,
+      "South Africa": 0.32,
+      "Sri Lanka": 0.62,
+      "West Indies": 0.56
+    },
+    "venue_map": {
+      "Eden Gardens": 0.432258064516129,
+      "Gaddafi Stadium": 0.4114285714285714,
+      "Lord's": 0.5272727272727272,
+      "Melbourne Cricket Ground": 0.4222222222222222,
+      "Newlands": 0.3916666666666666
+    }
+  },
+  "team_stats": {
+    "England": {
+      "avg_runs_5": 285.8,
+      "avg_runs_10": 286.1,
+      "win_rate_5": 0.4,
+      "win_rate_10": 0.5,
+      "avg_pp_runs": 55.6
+    },
+    "South Africa": {
+      "avg_runs_5": 279.4,
+      "avg_runs_10": 285.6,
+      "win_rate_5": 0.6,
+      "win_rate_10": 0.6,
+      "avg_pp_runs": 53.0
+    },
+    "New Zealand": {
+      "avg_runs_5": 305.4,
+      "avg_runs_10": 298.2,
+      "win_rate_5": 1.0,
+      "win_rate_10": 0.8,
+      "avg_pp_runs": 64.8
+    },
+    "India": {
+      "avg_runs_5": 289.4,
+      "avg_runs_10": 290.5,
+      "win_rate_5": 0.2,
+      "win_rate_10": 0.5,
+      "avg_pp_runs": 57.4
+    },
+    "West Indies": {
+      "avg_runs_5": 292.4,
+      "avg_runs_10": 288.4,
+      "win_rate_5": 0.6,
+      "win_rate_10": 0.5,
+      "avg_pp_runs": 59.2
+    },
+    "Sri Lanka": {
+      "avg_runs_5": 287.8,
+      "avg_runs_10": 285.3,
+      "win_rate_5": 0.2,
+      "win_rate_10": 0.3,
+      "avg_pp_runs": 57.2
+    },
+    "Pakistan": {
+      "avg_runs_5": 287.4,
+      "avg_runs_10": 293.4,
+      "win_rate_5": 0.6,
+      "win_rate_10": 0.7,
+      "avg_pp_runs": 57.2
+    },
+    "Australia": {
+      "avg_runs_5": 280.2,
+      "avg_runs_10": 283.1,
+      "win_rate_5": 0.2,
+      "win_rate_10": 0.4,
+      "avg_pp_runs": 54.6
+    }
+  },
+  "venue_stats": {
+    "Australia|||Eden Gardens": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "Australia|||Gaddafi Stadium": {
+      "matches": 7,
+      "win_rate": 0.42857142857142855
+    },
+    "Australia|||Lord's": {
+      "matches": 5,
+      "win_rate": 0.4
+    },
+    "Australia|||Melbourne Cricket Ground": {
+      "matches": 1,
+      "win_rate": 0.0
+    },
+    "Australia|||Newlands": {
+      "matches": 3,
+      "win_rate": 0.3333333333333333
+    },
+    "England|||Eden Gardens": {
+      "matches": 2,
+      "win_rate": 0.0
+    },
+    "England|||Gaddafi Stadium": {
+      "matches": 3,
+      "win_rate": 0.3333333333333333
+    },
+    "England|||Lord's": {
+      "matches": 2,
+      "win_rate": 1.0
+    },
+    "England|||Melbourne Cricket Ground": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "England|||Newlands": {
+      "matches": 1,
+      "win_rate": 0.0
+    },
+    "India|||Eden Gardens": {
+      "matches": 2,
+      "win_rate": 0.0
+    },
+    "India|||Gaddafi Stadium": {
+      "matches": 1,
+      "win_rate": 1.0
+    },
+    "India|||Lord's": {
+      "matches": 3,
+      "win_rate": 0.6666666666666666
+    },
+    "India|||Melbourne Cricket Ground": {
+      "matches": 1,
+      "win_rate": 0.0
+    },
+    "New Zealand|||Eden Gardens": {
+      "matches": 4,
+      "win_rate": 0.5
+    },
+    "New Zealand|||Gaddafi Stadium": {
+      "matches": 5,
+      "win_rate": 0.2
+    },
+    "New Zealand|||Lord's": {
+      "matches": 2,
+      "win_rate": 1.0
+    },
+    "New Zealand|||Melbourne Cricket Ground": {
+      "matches": 3,
+      "win_rate": 0.6666666666666666
+    },
+    "New Zealand|||Newlands": {
+      "matches": 1,
+      "win_rate": 0.0
+    },
+    "Pakistan|||Eden Gardens": {
+      "matches": 1,
+      "win_rate": 0.0
+    },
+    "Pakistan|||Lord's": {
+      "matches": 2,
+      "win_rate": 0.0
+    },
+    "Pakistan|||Melbourne Cricket Ground": {
+      "matches": 3,
+      "win_rate": 0.3333333333333333
+    },
+    "South Africa|||Eden Gardens": {
+      "matches": 6,
+      "win_rate": 0.5
+    },
+    "South Africa|||Gaddafi Stadium": {
+      "matches": 4,
+      "win_rate": 0.75
+    },
+    "South Africa|||Lord's": {
+      "matches": 3,
+      "win_rate": 0.6666666666666666
+    },
+    "South Africa|||Melbourne Cricket Ground": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "South Africa|||Newlands": {
+      "matches": 5,
+      "win_rate": 0.2
+    },
+    "Sri Lanka|||Eden Gardens": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "Sri Lanka|||Gaddafi Stadium": {
+      "matches": 3,
+      "win_rate": 0.0
+    },
+    "Sri Lanka|||Lord's": {
+      "matches": 5,
+      "win_rate": 0.4
+    },
+    "Sri Lanka|||Melbourne Cricket Ground": {
+      "matches": 5,
+      "win_rate": 0.4
+    },
+    "Sri Lanka|||Newlands": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "West Indies|||Eden Gardens": {
+      "matches": 2,
+      "win_rate": 1.0
+    },
+    "West Indies|||Gaddafi Stadium": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "West Indies|||Lord's": {
+      "matches": 1,
+      "win_rate": 1.0
+    },
+    "West Indies|||Newlands": {
+      "matches": 2,
+      "win_rate": 1.0
+    }
+  },
+  "h2h_stats": {
+    "England|||South Africa": 0.5,
+    "England|||New Zealand": 0.2,
+    "England|||India": 0.25,
+    "England|||West Indies": 0.6666666666666666,
+    "England|||Sri Lanka": 0.4,
+    "England|||Pakistan": 0.5,
+    "England|||Australia": 0.5,
+    "South Africa|||England": 0.5,
+    "South Africa|||New Zealand": 0.8571428571428571,
+    "South Africa|||India": 0.5,
+    "South Africa|||West Indies": 0.0,
+    "South Africa|||Sri Lanka": 1.0,
+    "South Africa|||Pakistan": 0.375,
+    "South Africa|||Australia": 0.5,
+    "New Zealand|||England": 0.8,
+    "New Zealand|||South Africa": 0.14285714285714285,
+    "New Zealand|||India": 0.25,
+    "New Zealand|||West Indies": 1.0,
+    "New Zealand|||Sri Lanka": 0.3333333333333333,
+    "New Zealand|||Pakistan": 0.75,
+    "New Zealand|||Australia": 0.625,
+    "India|||England": 0.75,
+    "India|||South Africa": 0.5,
+    "India|||New Zealand": 0.75,
+    "India|||West Indies": 0.0,
+    "India|||Sri Lanka": 0.8,
+    "India|||Pakistan": 0.5,
+    "India|||Australia": 0.6666666666666666,
+    "West Indies|||England": 0.3333333333333333,
+    "West Indies|||South Africa": 1.0,
+    "West Indies|||New Zealand": 0.0,
+    "West Indies|||India": 1.0,
+    "West Indies|||Sri Lanka": 1.0,
+    "West Indies|||Pakistan": 1.0,
+    "West Indies|||Australia": 0.0,
+    "Sri Lanka|||England": 0.6,
+    "Sri Lanka|||South Africa": 0.0,
+    "Sri Lanka|||New Zealand": 0.6666666666666666,
+    "Sri Lanka|||India": 0.2,
+    "Sri Lanka|||West Indies": 0.0,
+    "Sri Lanka|||Pakistan": 0.25,
+    "Sri Lanka|||Australia": 0.3333333333333333,
+    "Pakistan|||England": 0.5,
+    "Pakistan|||South Africa": 0.625,
+    "Pakistan|||New Zealand": 0.25,
+    "Pakistan|||India": 0.5,
+    "Pakistan|||West Indies": 0.0,
+    "Pakistan|||Sri Lanka": 0.75,
+    "Pakistan|||Australia": 0.8,
+    "Australia|||England": 0.5,
+    "Australia|||South Africa": 0.5,
+    "Australia|||New Zealand": 0.375,
+    "Australia|||India": 0.3333333333333333,
+    "Australia|||West Indies": 1.0,
+    "Australia|||Sri Lanka": 0.6666666666666666,
+    "Australia|||Pakistan": 0.2
+  },
+  "all_teams": [
+    "Australia",
+    "England",
+    "India",
+    "New Zealand",
+    "Pakistan",
+    "South Africa",
+    "Sri Lanka",
+    "West Indies"
+  ],
+  "all_venues": [
+    "Eden Gardens",
+    "Gaddafi Stadium",
+    "Lord's",
+    "Melbourne Cricket Ground",
+    "Newlands"
+  ],
+  "global_mean_runs": 283.25,
+  "global_mean_win_rate": 0.44,
+  "train_size": 80,
+  "test_size": 20,
+  "accuracy": 0.5,
+  "auc": 0.5729
+}

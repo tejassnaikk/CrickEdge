@@ -1,0 +1,329 @@
+{
+  "format": "odi",
+  "feature_cols": [
+    "team1_won_toss",
+    "toss_elect_bat",
+    "team1_avg_runs_5",
+    "team2_avg_runs_5",
+    "team1_avg_runs_10",
+    "team2_avg_runs_10",
+    "team1_win_rate_5",
+    "team2_win_rate_5",
+    "team1_win_rate_10",
+    "team2_win_rate_10",
+    "team1_avg_pp_runs",
+    "team2_avg_pp_runs",
+    "h2h_team1_win_rate",
+    "team1_venue_matches",
+    "team1_venue_win_rate",
+    "team1_encoded",
+    "team2_encoded",
+    "venue_encoded"
+  ],
+  "target_encodings": {
+    "team1_map": {
+      "Afghanistan": 0.496,
+      "Australia": 0.408695652173913,
+      "Bangladesh": 0.4352941176470588,
+      "England": 0.4272727272727273,
+      "India": 0.408695652173913,
+      "New Zealand": 0.52,
+      "Pakistan": 0.3931034482758621,
+      "South Africa": 0.4476190476190476
+    },
+    "team2_map": {
+      "Afghanistan": 0.5222222222222223,
+      "Australia": 0.4272727272727273,
+      "Bangladesh": 0.4384615384615384,
+      "England": 0.475,
+      "India": 0.416,
+      "New Zealand": 0.4,
+      "Pakistan": 0.408695652173913,
+      "South Africa": 0.4476190476190476
+    },
+    "venue_map": {
+      "Eden Gardens": 0.4769230769230769,
+      "Lord's": 0.475,
+      "Melbourne Cricket Ground": 0.4685714285714285,
+      "Narendra Modi Stadium": 0.4620689655172414,
+      "SuperSport Park": 0.3444444444444444
+    }
+  },
+  "team_stats": {
+    "England": {
+      "avg_runs_5": 291.2,
+      "avg_runs_10": 282.7,
+      "win_rate_5": 0.6,
+      "win_rate_10": 0.7,
+      "avg_pp_runs": 60.0
+    },
+    "South Africa": {
+      "avg_runs_5": 260.8,
+      "avg_runs_10": 276.7,
+      "win_rate_5": 0.4,
+      "win_rate_10": 0.5,
+      "avg_pp_runs": 46.2
+    },
+    "India": {
+      "avg_runs_5": 279.8,
+      "avg_runs_10": 278.8,
+      "win_rate_5": 0.2,
+      "win_rate_10": 0.3,
+      "avg_pp_runs": 53.6
+    },
+    "New Zealand": {
+      "avg_runs_5": 275.4,
+      "avg_runs_10": 281.8,
+      "win_rate_5": 0.6,
+      "win_rate_10": 0.7,
+      "avg_pp_runs": 52.0
+    },
+    "Pakistan": {
+      "avg_runs_5": 272.6,
+      "avg_runs_10": 269.9,
+      "win_rate_5": 0.4,
+      "win_rate_10": 0.4,
+      "avg_pp_runs": 50.4
+    },
+    "Australia": {
+      "avg_runs_5": 286.8,
+      "avg_runs_10": 283.0,
+      "win_rate_5": 0.6,
+      "win_rate_10": 0.5,
+      "avg_pp_runs": 57.8
+    },
+    "Bangladesh": {
+      "avg_runs_5": 274.4,
+      "avg_runs_10": 280.4,
+      "win_rate_5": 0.4,
+      "win_rate_10": 0.5,
+      "avg_pp_runs": 51.6
+    },
+    "Afghanistan": {
+      "avg_runs_5": 281.2,
+      "avg_runs_10": 274.0,
+      "win_rate_5": 0.6,
+      "win_rate_10": 0.5,
+      "avg_pp_runs": 54.2
+    }
+  },
+  "venue_stats": {
+    "Afghanistan|||Eden Gardens": {
+      "matches": 1,
+      "win_rate": 1.0
+    },
+    "Afghanistan|||Lord's": {
+      "matches": 3,
+      "win_rate": 0.6666666666666666
+    },
+    "Afghanistan|||Melbourne Cricket Ground": {
+      "matches": 4,
+      "win_rate": 0.5
+    },
+    "Afghanistan|||Narendra Modi Stadium": {
+      "matches": 3,
+      "win_rate": 0.6666666666666666
+    },
+    "Afghanistan|||SuperSport Park": {
+      "matches": 4,
+      "win_rate": 0.25
+    },
+    "Australia|||Eden Gardens": {
+      "matches": 2,
+      "win_rate": 0.0
+    },
+    "Australia|||Melbourne Cricket Ground": {
+      "matches": 4,
+      "win_rate": 0.75
+    },
+    "Australia|||Narendra Modi Stadium": {
+      "matches": 1,
+      "win_rate": 1.0
+    },
+    "Australia|||SuperSport Park": {
+      "matches": 6,
+      "win_rate": 0.16666666666666666
+    },
+    "Bangladesh|||Narendra Modi Stadium": {
+      "matches": 3,
+      "win_rate": 0.3333333333333333
+    },
+    "Bangladesh|||SuperSport Park": {
+      "matches": 4,
+      "win_rate": 0.5
+    },
+    "England|||Lord's": {
+      "matches": 1,
+      "win_rate": 1.0
+    },
+    "England|||Melbourne Cricket Ground": {
+      "matches": 6,
+      "win_rate": 0.5
+    },
+    "England|||Narendra Modi Stadium": {
+      "matches": 3,
+      "win_rate": 0.3333333333333333
+    },
+    "England|||SuperSport Park": {
+      "matches": 2,
+      "win_rate": 0.0
+    },
+    "India|||Eden Gardens": {
+      "matches": 4,
+      "win_rate": 0.5
+    },
+    "India|||Lord's": {
+      "matches": 1,
+      "win_rate": 0.0
+    },
+    "India|||Melbourne Cricket Ground": {
+      "matches": 1,
+      "win_rate": 0.0
+    },
+    "India|||Narendra Modi Stadium": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "India|||SuperSport Park": {
+      "matches": 5,
+      "win_rate": 0.4
+    },
+    "New Zealand|||Eden Gardens": {
+      "matches": 1,
+      "win_rate": 1.0
+    },
+    "New Zealand|||Lord's": {
+      "matches": 1,
+      "win_rate": 1.0
+    },
+    "New Zealand|||Melbourne Cricket Ground": {
+      "matches": 2,
+      "win_rate": 1.0
+    },
+    "New Zealand|||Narendra Modi Stadium": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "New Zealand|||SuperSport Park": {
+      "matches": 4,
+      "win_rate": 0.25
+    },
+    "Pakistan|||Eden Gardens": {
+      "matches": 5,
+      "win_rate": 0.2
+    },
+    "Pakistan|||Lord's": {
+      "matches": 6,
+      "win_rate": 0.3333333333333333
+    },
+    "Pakistan|||Melbourne Cricket Ground": {
+      "matches": 5,
+      "win_rate": 0.4
+    },
+    "Pakistan|||Narendra Modi Stadium": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "Pakistan|||SuperSport Park": {
+      "matches": 1,
+      "win_rate": 1.0
+    },
+    "South Africa|||Eden Gardens": {
+      "matches": 3,
+      "win_rate": 1.0
+    },
+    "South Africa|||Lord's": {
+      "matches": 2,
+      "win_rate": 0.5
+    },
+    "South Africa|||Melbourne Cricket Ground": {
+      "matches": 3,
+      "win_rate": 0.0
+    },
+    "South Africa|||Narendra Modi Stadium": {
+      "matches": 3,
+      "win_rate": 0.3333333333333333
+    }
+  },
+  "h2h_stats": {
+    "England|||South Africa": 0.0,
+    "England|||India": 0.6,
+    "England|||New Zealand": 0.4,
+    "England|||Pakistan": 0.8333333333333334,
+    "England|||Australia": 0.0,
+    "England|||Bangladesh": 0.5,
+    "England|||Afghanistan": 0.25,
+    "South Africa|||England": 1.0,
+    "South Africa|||India": 0.4,
+    "South Africa|||New Zealand": 0.5,
+    "South Africa|||Pakistan": 0.5,
+    "South Africa|||Australia": 0.5,
+    "South Africa|||Bangladesh": 0.5,
+    "South Africa|||Afghanistan": 0.3333333333333333,
+    "India|||England": 0.4,
+    "India|||South Africa": 0.6,
+    "India|||New Zealand": 0.3333333333333333,
+    "India|||Pakistan": 0.375,
+    "India|||Australia": 0.75,
+    "India|||Bangladesh": 1.0,
+    "India|||Afghanistan": 0.5,
+    "New Zealand|||England": 0.6,
+    "New Zealand|||South Africa": 0.5,
+    "New Zealand|||India": 0.6666666666666666,
+    "New Zealand|||Pakistan": 0.6666666666666666,
+    "New Zealand|||Australia": 0.6666666666666666,
+    "New Zealand|||Bangladesh": 0.5,
+    "New Zealand|||Afghanistan": 0.6666666666666666,
+    "Pakistan|||England": 0.16666666666666666,
+    "Pakistan|||South Africa": 0.5,
+    "Pakistan|||India": 0.625,
+    "Pakistan|||New Zealand": 0.3333333333333333,
+    "Pakistan|||Australia": 0.6,
+    "Pakistan|||Bangladesh": 0.5,
+    "Pakistan|||Afghanistan": 0.5,
+    "Australia|||England": 1.0,
+    "Australia|||South Africa": 0.5,
+    "Australia|||India": 0.25,
+    "Australia|||New Zealand": 0.3333333333333333,
+    "Australia|||Pakistan": 0.4,
+    "Australia|||Bangladesh": 0.4,
+    "Australia|||Afghanistan": 1.0,
+    "Bangladesh|||England": 0.5,
+    "Bangladesh|||South Africa": 0.5,
+    "Bangladesh|||India": 0.0,
+    "Bangladesh|||New Zealand": 0.5,
+    "Bangladesh|||Pakistan": 0.5,
+    "Bangladesh|||Australia": 0.6,
+    "Bangladesh|||Afghanistan": 0.6,
+    "Afghanistan|||England": 0.75,
+    "Afghanistan|||South Africa": 0.6666666666666666,
+    "Afghanistan|||India": 0.5,
+    "Afghanistan|||New Zealand": 0.3333333333333333,
+    "Afghanistan|||Pakistan": 0.5,
+    "Afghanistan|||Australia": 0.0,
+    "Afghanistan|||Bangladesh": 0.4
+  },
+  "all_teams": [
+    "Afghanistan",
+    "Australia",
+    "Bangladesh",
+    "England",
+    "India",
+    "New Zealand",
+    "Pakistan",
+    "South Africa"
+  ],
+  "all_venues": [
+    "Eden Gardens",
+    "Lord's",
+    "Melbourne Cricket Ground",
+    "Narendra Modi Stadium",
+    "SuperSport Park"
+  ],
+  "global_mean_runs": 278.3,
+  "global_mean_win_rate": 0.44,
+  "train_size": 80,
+  "test_size": 20,
+  "accuracy": 0.75,
+  "auc": 0.7879
+}
